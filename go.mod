@@ -1,0 +1,3 @@
+module tutorial-golang-embed
+
+go 1.24.11
